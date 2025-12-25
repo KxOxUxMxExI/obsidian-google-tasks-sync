@@ -1,0 +1,50 @@
+/* Google Tasks Sync & Gcal Sync 共通スタイル */
+
+/* 設定画面のスタイル */
+.google-tasks-settings {
+    padding: 20px;
+}
+
+.google-tasks-settings .setting-item {
+    margin-bottom: 20px;
+}
+
+/* 認証ステータス */
+.google-tasks-status {
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* ===== マーカー非表示の魔法 ===== */
+/* cssclasses: gcal-sync があるノート内 */
+
+/* 1. 編集モード (Live Preview) */
+
+/* 誤爆回避: id付きタスク(<!-- -->)を消さないために、
+   単なる .cm-comment ではなく、Obsidian固有のコメントマーカー (%%) をターゲットにする */
+
+/* %%start%% や %%end%% を含む行全体を非表示 */
+/* .cm-comment-start は %% の部分に付くクラス */
+.gcal-sync .cm-line:has(.cm-comment-start) {
+    display: none !important;
+    height: 0px !important;
+    margin: 0px !important;
+    padding: 0px !important;
+}
+
+/* 念のため、マーカー部分だけでも消しておく */
+.gcal-sync .cm-comment-start,
+.gcal-sync .cm-comment-end {
+    display: none !important;
+}
+
+/* 2. 閲覧モード (Reading View) */
+/* 閲覧モードでは %% コメントは自動的に消えるので、HTMLコメント対策は不要 */
+
+
+/* 3. その他の調整 */
+.google-tasks-list-table th {
+    background-color: var(--background-secondary);
+}

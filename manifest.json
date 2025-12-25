@@ -1,0 +1,10 @@
+{
+    "id": "obsidian-google-tasks-sync",
+    "name": "Google Tasks Sync",
+    "version": "1.0.0",
+    "minAppVersion": "0.15.0",
+    "description": "Sync Google Tasks with Obsidian Daily Notes.",
+    "author": "Rikou",
+    "authorUrl": "https://github.com/KxOxUxMxExI",
+    "isDesktopOnly": false
+}
